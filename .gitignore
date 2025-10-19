@@ -1,0 +1,21 @@
+﻿/TilicomLite.Web/appsettings.Development.json
+obj
+bin
+.vs
+/Tilicom.Persistence/Models/Generated/ood.flag
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+bin/
+obj/
+
+# Umbraco specific
+umbraco/Temp/
+umbraco/Logs/
+umbraco/Data/TEMP/
+umbraco/Data/Preview/
+umbraco/ModelsBuilder/

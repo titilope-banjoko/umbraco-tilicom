@@ -1,0 +1,20 @@
+﻿@using Umbraco.Cms.Web.Common.PublishedModels;
+@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage<Tilicom.Persistence.ViewModels.Shared.BreadcrumbsViewModel>
+@using ContentModels = Tilicom.Persistence.Models;
+
+@if(Model.Links.Count > 1) {
+    var last = Model.Links.Last();
+    <div class="breadcrumb">
+        @foreach (var lnk in Model.Links.SkipLast(1))
+        {
+            <a href="@lnk.Url">@lnk.Text</a> @Html.Raw("&gt;")
+        }
+
+        <a href="@last.Url">@last.Text</a>
+    </div>
+} else if(Model.Links.Count == 1)
+{
+    <div class="breadcrumb">
+        <a href="@Model.Links[0].Url">@Model.Links[0].Text</a>
+    </div>
+}

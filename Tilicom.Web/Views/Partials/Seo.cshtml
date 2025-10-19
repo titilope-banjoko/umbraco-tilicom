@@ -1,0 +1,21 @@
+﻿@using Umbraco.Cms.Web.Common.PublishedModels;
+@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage<Tilicom.Persistence.ViewModels.Shared.SeoViewModel>
+@using ContentModels = Tilicom.Persistence.Models;
+
+@if (Model != null)
+{
+    <meta name="description" content="@Model.SeoDescription">
+    <meta name="keywords" content="@Model.SeoKeywords">
+    <link rel="canonical" href="@Model.CanonicalLink" />
+
+    @foreach (var link in Model.AlternateLanguageLinks)
+    {
+        <link rel="alternate" hreflang="@link.LanguageCulture
+        " href="@link.Url" />
+    }
+    @if (Model.HideFromSearchEngines)
+    {
+        <meta name="robots" content="noindex,nofollow" />
+    }
+    <title>@Model.SeoTitle</title>
+}

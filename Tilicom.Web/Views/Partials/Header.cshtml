@@ -1,0 +1,38 @@
+﻿@using Umbraco.Cms.Web.Common.PublishedModels;
+@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage<Tilicom.Persistence.ViewModels.Shared.HeaderViewModel>
+@using ContentModels = Tilicom.Persistence.Models;
+
+@* <header>
+    <img class="logo" src="@Model.Logo.Url" alt="@Model.Logo.AlternateText"/>
+    <img class="logo-mobile" src="@Model.LogoMobile.Url" alt="@Model.LogoMobile.AlternateText"/>
+    <nav>
+        <ul>
+        @foreach(var item in Model.MainNavigation) {
+            <li>
+                @await Html.PartialAsync("/Views/Partials/MainNavigation.cshtml", item)
+            </li>
+        }
+        </ul>
+    </nav>
+</header> *@
+
+
+<!-- Header Section Start -->
+<header class="header">
+    <div class="container-fluid">
+        <div class="logo pull-left">
+            <h1><a href="index.html">EVERGREEN</a></h1>
+            <!-- <a href="#"><img src="img/logo.png" alt="" title="" /></a>-->
+        </div>
+
+        <nav id="nav-menu-container">
+            <ul class="nav-menu">
+                <li class="menu-active"><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<!-- Header Section End -->

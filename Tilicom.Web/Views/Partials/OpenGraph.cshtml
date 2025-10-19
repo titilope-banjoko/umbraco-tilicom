@@ -1,0 +1,15 @@
+﻿@using Umbraco.Cms.Web.Common.PublishedModels;
+@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage<Tilicom.Persistence.ViewModels.Shared.OpenGraphViewModel>
+@using ContentModels = Tilicom.Persistence.Models;
+
+@if (Model != null)
+{
+    <!-- Open Graph -->
+    <meta property="og:type" content="@Model.Type" />
+    <meta property="og:url" content="@Model.CanonicalUrl" />
+    <meta property="og:locale" content="@Model.Locale" />
+    <meta property="og:site_name" content="@Model.SiteName" />
+    <meta property="og:title" content="@Model.Title" />
+    <meta property="og:description" content="@Model.Description" />
+    <meta property="og:image" content="@Model.Image" />
+}

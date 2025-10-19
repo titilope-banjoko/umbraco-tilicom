@@ -1,0 +1,60 @@
+﻿@using Tilicom.Persistence.ViewModels.Pages.Contracts
+@inherits UmbracoViewPage<IPageViewModel>
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>EVERGREEN | HTML Business Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicons -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:200,300|Nunito:400,700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS File -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="vendor/ionicons/css/ionicons.min.css" rel="stylesheet">
+    <link href="vendor/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="vendor/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="/favicon.ico" rel="icon" />
+    <partial name="/Views/Partials/OpenGraph.cshtml" model="@Model.OpenGraph" />
+    <partial name="/Views/Partials/Seo.cshtml" model="@Model.Seo" />
+
+    <a href="#" class="back-to-top"><i class="ion-md-arrow-dropup"></i></a>
+
+    <!-- Vendor JS Files -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/jquery/jquery-migrate.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/easing/easing.min.js"></script>
+    <script src="vendor/superfish/hoverIntent.js"></script>
+    <script src="vendor/superfish/superfish.min.js"></script>
+    <script src="vendor/waypoints/waypoints.min.js"></script>
+    <script src="vendor/touchSwipe/jquery.touchSwipe.min.js"></script>
+    <script src="vendor/counterup/counterup.min.js"></script>
+    <script src="vendor/owlcarousel/owl.carousel.min.js"></script>
+    <script src="vendor/isotope/isotope.pkgd.min.js"></script>
+    <script src="vendor/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Main Javascript File -->
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <partial name="/Views/Partials/Header.cshtml" model="@Model.Header" />
+    @RenderBody()
+    <partial name="/Views/Partials/Footer.cshtml" model="@Model.Footer" />
+</body>
+</html>

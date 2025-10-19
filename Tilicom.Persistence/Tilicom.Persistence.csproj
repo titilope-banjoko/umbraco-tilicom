@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<WarningsAsErrors>CS8600;CS8601;CS8602;CS8604;CS8613;CS8614;CS8619;CS8620;CS8622;CS8625;CS8629;CS8633;CS8524;CS8509;CS8524;CS8767</WarningsAsErrors>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+	  <WarningLevel>9999</WarningLevel>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+	  <WarningLevel>9999</WarningLevel>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Compile Remove="ViewModels\Converters\**" />
+	  <EmbeddedResource Remove="ViewModels\Converters\**" />
+	  <None Remove="ViewModels\Converters\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+		<Folder Include="Models\Generated\" />
+		<Folder Include="Configuration\Contracts\" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Lucene.Net.Highlighter" Version="4.8.0-beta00017" />
+		<PackageReference Include="Microsoft.AspNetCore.Hosting" Version="2.2.7" />
+		<PackageReference Include="Microsoft.AspNetCore.Http" Version="2.2.2" />
+		<PackageReference Include="System.IO.Abstractions" Version="21.0.29" />
+		<PackageReference Include="Umbraco.Cms" Version="13.9.2" />
+		<PackageReference Include="Umbraco.Cms.Core" Version="13.9.2" />
+		<PackageReference Include="Umbraco.Cms.Examine.Lucene" Version="13.9.2" />
+		<PackageReference Include="Umbraco.Cms.Infrastructure" Version="13.9.2" />
+	</ItemGroup>
+
+</Project>

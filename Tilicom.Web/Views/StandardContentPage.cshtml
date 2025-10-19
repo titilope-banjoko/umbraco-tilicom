@@ -1,0 +1,13 @@
+﻿@using Umbraco.Cms.Web.Common.PublishedModels;
+@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage<Tilicom.Persistence.ViewModels.Pages.StandardContentPageViewModel>
+@using ContentModels = Tilicom.Persistence.Models;
+@{
+    Layout = "Layouts/_Layout.cshtml";
+}
+<main class="standard">
+    @await Html.PartialAsync("/Views/Partials/Breadcrumbs.cshtml", Model.Breadcrumbs)
+
+    <div class="wrap">
+        <h1>@Model.PageTitle</h1>
+    </div>
+</main>
